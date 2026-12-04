@@ -104,7 +104,7 @@ export function DomainPage({ data, content, isVisible = true }: DomainPageProps)
         </h2>
 
         {/* Row c: Deck, centred italic, balanced */}
-        <p
+        {pageData.deck && (<p
           className="deck"
           style={{
             fontFamily: "var(--font-body)",
@@ -119,7 +119,7 @@ export function DomainPage({ data, content, isVisible = true }: DomainPageProps)
           }}
         >
           {pageData.deck}
-        </p>
+        </p>)}
 
         <hr className="fb-rule-hairline" style={{ margin: "0.2cqw 0 0.4cqw 0" }} />
       </div>
